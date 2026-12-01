@@ -154,13 +154,13 @@ const levelAttributes = {
         mother_include: true,
         background_image_path: "url('images/game_environment/scene2.svg')"        
     }, 
-    5:{
-        description: "Level 5, 12 Birds, full maze",
-        max_Birds: 12,
-        state_range: 6,
-        mother_include: false,
-        //background_image_path: "url('images/game_environment/scene.svg')"
-    }
+    // 5:{
+    //     description: "Level 5, 12 Birds, full maze",
+    //     max_Birds: 12,
+    //     state_range: 6,
+    //     mother_include: false,
+    //     //background_image_path: "url('images/game_environment/scene.svg')"
+    // }
 }
 
 let MAX_LEVEL = 5;
