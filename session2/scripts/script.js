@@ -173,6 +173,8 @@ function newLevel(){
   // if (deadBirds < Math.ceil(levelAttributes[curLevel].max_Birds / 2)){
     curLevel++;
     transitionMessage = "Level " + (curLevel + 1);
+    bgm.pause(); // stop background music 
+    bgm.currentTime = 0; // start background music from beginning    
   }
 
   if (curLevel > MAX_LEVEL){
@@ -906,6 +908,14 @@ window.addEventListener('load', function (e){
   gameInterval = this.setInterval(pulsatingStart, speed)
 });
 
+//song 
+transitionImageContainer.addEventListener('click', async () => {
+  try {
+    await bgm.play();
+  } catch (err) {
+    console.error('Playback failed:', err);
+  }
+});
 
 /**
  * adds a hint arrow if the user attempts to run code without selecting a bird or creating code
