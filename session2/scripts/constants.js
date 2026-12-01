@@ -171,7 +171,7 @@ const eatSound = new Audio('sound_mp3/correct.wav');
 const drinkSound = new Audio('sound_mp3/correct.wav');
 const dieSound = new Audio('sound_mp3/die.wav');
 
-const bgm = new Audio('sound_mp3/Game Song.mp3');
+const bgm = new Audio('sound_mp3/game_song.mp3');
 bgm.loop = true; // Replays automatically when finished
 
 const fly_sprites = ['images/chicks/squarton_resting_position_1.svg', 'images/chicks/squarton_resting_position_2.svg'];
